@@ -1,0 +1,20 @@
+# Simulation outputs
+*.vcd
+
+# Executables
+*.exe
+*.out
+
+# Icarus Verilog output files
+*_sim
+simv
+out
+
+# GTKWave files
+*.gtkw
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
